@@ -1,0 +1,14 @@
+# Ignore figure folders
+Fixed_Threshold_Figures/
+SW_DVFS_Figures/
+
+# Ignore all log/output JSON files
+*.json
+
+# Ignore all PNG figures and CSV/TXT results
+*.png
+*.csv
+*.txt
+
+# Ignore temporary files
+tempCodeRunnerFile.py
